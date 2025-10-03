@@ -1,0 +1,33 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+node_modules/
+*.log
+.DS_Store
+.env
+
+# Test files
+test-example.json
+
+# Build artifacts
+*.tsbuildinfo
+
+# IDE files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Git files
+.git/
+.gitignore
+
+# Documentation that's not needed in package
+PROJECT_SUMMARY.md
+CHECKLIST.md
+example-config.json
+
+# Notes folder (user generated)
+notes/

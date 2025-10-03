@@ -1,0 +1,59 @@
+{
+  "name": "@tricrepe/flownoter",
+  "version": "1.0.0",
+  "description": "MCP server for saving conversation notes as markdown files",
+  "type": "module",
+  "main": "./dist/index.js",
+  "bin": {
+    "flownoter": "./dist/index.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build",
+    "start": "node dist/index.js"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "notes",
+    "conversation",
+    "markdown",
+    "ai",
+    "assistant",
+    "typescript"
+  ],
+  "author": "tricrepe",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/tricrepe/flownoter.git"
+  },
+  "bugs": {
+    "url": "https://github.com/tricrepe/flownoter/issues"
+  },
+  "homepage": "https://github.com/tricrepe/flownoter#readme",
+  "files": [
+    "dist",
+    "README.md",
+    "README_CN.md",
+    "QUICKSTART.md",
+    "USAGE.md",
+    "EXAMPLE.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.19.1",
+    "zod": "^3.25.76"
+  },
+  "devDependencies": {
+    "@types/node": "^24.6.2",
+    "tsx": "^4.20.6",
+    "typescript": "^5.9.3"
+  }
+}

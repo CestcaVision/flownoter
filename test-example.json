@@ -1,0 +1,14 @@
+{
+  "messages": [
+    {
+      "role": "user",
+      "content": "创建一个mcp server,用ts语言，command方式为npx"
+    },
+    {
+      "role": "assistant",
+      "content": "<thinking>This is some internal thinking process that should be filtered out</thinking>\n\n我已经为你创建了一个完整的 MCP server。这个服务器具有以下功能：\n\n1. 可以将最近的 n 轮对话保存为 markdown 笔记\n2. 自动创建 notes 文件夹（如果不存在）\n3. 过滤掉思考过程和工具调用\n4. 添加时间戳\n\n<function_calls>...</function_calls>"
+    }
+  ],
+  "user_question": "创建一个MCP server",
+  "num_messages": 1
+}
